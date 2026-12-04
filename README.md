@@ -4,7 +4,7 @@
 
 Built as the capstone project for the **AWS AI & ML Scholars — Agentic AI Business Professional Nanodegree** (Udacity), this project turns three disconnected systems into one interactive view for **Sarah Chen, VP of Revenue Operations**, so leadership can see the full customer journey — and ask questions about it in plain English — without touching a spreadsheet.
 
-**Author:** Rania Triek · **Date:** September 2026
+ ·
 
 ---
 
